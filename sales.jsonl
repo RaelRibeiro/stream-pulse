@@ -1,0 +1,5 @@
+{"id":"s1","shop":"east","timestamp":"2026-01-01T09:03:00-03:00","cents":399}
+{"id":"s2","shop":"east","timestamp":"2026-01-01T12:04:00Z","cents":100}
+{"id":"s1","shop":"east","timestamp":"2026-01-01T12:03:00Z","cents":399}
+{"id":"s2","shop":"east","timestamp":"2026-01-01T12:04:00Z","cents":500}
+{"id":"s3","shop":"east","timestamp":"missing","cents":50}

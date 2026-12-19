@@ -1,0 +1,14 @@
+target/
+obj/
+bin/
+*.log
+*.db*
+*.sqlite*
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+.terraform/
+*.tfstate*
+*.tfvars
+*.exe
